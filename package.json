@@ -5,6 +5,7 @@
   "main": "server.js",
   "scripts": {
     "dev": "nodemon server.js",
+    "start": "nodemon server.js",
     "seed": "node seed.js"
   },
   "dependencies": {
