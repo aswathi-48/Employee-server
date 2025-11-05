@@ -10,7 +10,6 @@ function mapRow(r) {
     employee_code: r.user?.employee_code,
     shift_date: r.shift_date,
     shift: r.shift,
-    // if you have times in your schema, include:
     start_time: r.start_time,
     end_time: r.end_time,
   };
